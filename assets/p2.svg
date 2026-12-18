@@ -1,22 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 190" width="490" height="190">
-<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00b8ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
-<radialGradient id="gl" cx=".1" cy=".0" r=".9"><stop offset="0" stop-color="#00b8ff" stop-opacity=".22"/><stop offset="1" stop-color="#00b8ff" stop-opacity="0"/></radialGradient>
-<clipPath id="c"><rect width="490" height="190" rx="16"/></clipPath></defs>
-<style>.m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,monospace} .s{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
-.sh{stroke-dasharray:90 900;animation:sh 5s linear infinite} @keyframes sh{to{stroke-dashoffset:-1980}}
-.ar{animation:ar 1.6s ease-in-out infinite} @keyframes ar{50%{transform:translateX(6px)}}
-.pulse{animation:p 2s ease-in-out infinite} @keyframes p{50%{opacity:.3}}</style>
-<g clip-path="url(#c)"><rect width="490" height="190" fill="#0b0f19"/><rect width="490" height="190" fill="url(#gl)"/>
-<text x="470" y="60" text-anchor="end" class="m" font-size="64" font-weight="800" fill="#fff" opacity=".04">02</text></g>
-<rect x="1" y="1" width="488" height="188" rx="15" fill="none" stroke="#30363d"/>
-<rect class="sh" x="1" y="1" width="488" height="188" rx="15" fill="none" stroke="url(#b)" stroke-width="2.5" stroke-linecap="round"/>
-<g transform="translate(28,30)" fill="none" stroke="#00b8ff" stroke-width="2" stroke-linejoin="round"><path d="M0 3a3 3 0 0 1 3-3h7l3 4h9a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3z"/></g>
-<text x="68" y="48" class="m" font-size="12" fill="#7d8590">lucasmartinssw /</text>
-<text x="28" y="92" class="m" font-size="26" font-weight="800" fill="#e6edf3">mobile-if-presence</text>
-<text x="28" y="122" class="s" font-size="16" fill="#9da7b3">App mobile de presença</text>
-<line x1="28" y1="141" x2="462" y2="141" stroke="#21262d"/>
-<circle class="pulse" cx="34" cy="165" r="6" fill="#cc6699"/>
-<text x="48" y="170" class="m" font-size="14" fill="#c9d1d9">SCSS</text>
-<text x="396" y="170" text-anchor="end" class="m" font-size="14" fill="#00b8ff">ver repositório</text>
-<g class="ar"><path d="M410 165h38m-8-7l8 7-8 7" fill="none" stroke="#00b8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 160" width="490" height="160">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1522"/><stop offset="1" stop-color="#0a0d14"/></linearGradient>
+<linearGradient id="top" x1="0" x2="1"><stop offset="0" stop-color="#8fa8d8" stop-opacity=".7"/><stop offset="1" stop-color="#8fa8d8" stop-opacity="0"/></linearGradient></defs>
+<style>text{font-family:Inter,'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif} .ar{animation:ar 2.4s ease-in-out infinite} @keyframes ar{50%{transform:translateX(5px)}}</style>
+<rect x=".5" y=".5" width="489" height="159" rx="15.5" fill="url(#bg)" stroke="#1b2233"/>
+<rect x="24" y=".5" width="120" height="1" fill="url(#top)"/>
+<text x="28" y="40" font-size="13" fill="#7d8798">lucasmartinssw</text>
+<text x="28" y="76" font-size="25" font-weight="600" letter-spacing="-.5" fill="#e8edf7">mobile-if-presence</text>
+<text x="28" y="104" font-size="15" fill="#7d8798">App mobile de presença</text>
+<circle cx="32" cy="135" r="4" fill="#5b7bbd"/><text x="44" y="140" font-size="13" fill="#aab4c6">SCSS</text>
+<g class="ar"><path d="M440 135h20m-6-6l6 6-6 6" fill="none" stroke="#8fa8d8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
 </svg>

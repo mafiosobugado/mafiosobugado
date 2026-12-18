@@ -1,22 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ffa3"/><stop offset=".55" stop-color="#00b8ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
-<linearGradient id="wv1" x1="0" x2="1"><stop offset="0" stop-color="#00ffa3" stop-opacity=".5"/><stop offset="1" stop-color="#a855f7" stop-opacity=".5"/></linearGradient>
-<linearGradient id="wv2" x1="0" x2="1"><stop offset="0" stop-color="#00b8ff" stop-opacity=".4"/><stop offset="1" stop-color="#00ffa3" stop-opacity=".4"/></linearGradient>
-<clipPath id="c"><rect width="1000" height="300" rx="20"/></clipPath>
-<filter id="bl"><feGaussianBlur stdDeviation="10"/></filter></defs>
-<style>.m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,monospace} .s{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
-.w1{animation:w 9s linear infinite} .w2{animation:w 14s linear infinite reverse} @keyframes w{to{transform:translateX(-500px)}}
-.btn{animation:bt 2.4s ease-in-out infinite;transform-origin:500px 150px} @keyframes bt{50%{transform:scale(1.045)}}
-.blink{animation:blink 1s steps(2) infinite} @keyframes blink{50%{opacity:0}}</style>
-<g clip-path="url(#c)"><rect width="1000" height="300" fill="#0b0f19"/>
-<g class="w2"><path d="M0 235 Q125 195 250 235 T500 235 T750 235 T1000 235 T1250 235 T1500 235 V300 H0Z" fill="url(#wv2)"/></g>
-<g class="w1"><path d="M0 255 Q125 225 250 255 T500 255 T750 255 T1000 255 T1250 255 T1500 255 V300 H0Z" fill="url(#wv1)"/></g>
-<text x="500" y="70" text-anchor="middle" class="m" font-size="16" fill="#00ffa3">// próximo passo</text>
-<text x="500" y="112" text-anchor="middle" class="s" font-size="40" font-weight="800" fill="url(#g)">Vamos construir algo juntos?</text>
-<g class="btn"><rect x="380" y="136" width="240" height="56" rx="28" fill="url(#g)" filter="url(#bl)" opacity=".55"/>
-<rect x="380" y="136" width="240" height="56" rx="28" fill="url(#g)"/>
-<text x="500" y="171" text-anchor="middle" class="s" font-size="19" font-weight="800" fill="#0b0f19">Falar no LinkedIn  →</text></g>
-<text x="500" y="226" text-anchor="middle" class="m" font-size="14" fill="#9da7b3">in/marcos-antonio-o<tspan class="blink" fill="#00ffa3">_</tspan></text>
-</g>
-<rect x="1" y="1" width="998" height="298" rx="19" fill="none" stroke="url(#g)" stroke-opacity=".45" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 170" width="1000" height="170">
+<defs><radialGradient id="g" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#5b7bbd" stop-opacity=".18"/><stop offset="1" stop-color="#5b7bbd" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1000" height="170" rx="18"/></clipPath></defs>
+<style>text{font-family:Inter,'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif} .p{animation:p 3.2s ease-in-out infinite} @keyframes p{50%{opacity:.55}}</style>
+<g clip-path="url(#c)"><rect width="1000" height="170" fill="#0a0d14"/><rect width="1000" height="170" fill="url(#g)"/></g>
+<rect x=".5" y=".5" width="999" height="169" rx="17.5" fill="none" stroke="#1b2233"/>
+<text x="500" y="70" text-anchor="middle" font-size="28" font-weight="600" letter-spacing="-.5" fill="#e8edf7">Vamos conversar?</text>
+<g class="p"><rect x="400" y="94" width="200" height="40" rx="20" fill="none" stroke="#8fa8d8" stroke-opacity=".7"/>
+<text x="500" y="119" text-anchor="middle" font-size="15" font-weight="500" fill="#8fa8d8">LinkedIn  →</text></g>
 </svg>
