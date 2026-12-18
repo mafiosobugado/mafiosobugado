@@ -23,7 +23,7 @@ Me chamo Marcos Antonio, sou apaixonado por tecnologia e desenvolvimento de soft
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### Linguagens e Tecnologias
 
 <img 
     align="left" 
