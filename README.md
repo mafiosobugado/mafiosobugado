@@ -42,12 +42,23 @@
 
 <br/>
 
+<p align="center"><sub>🔒 Projetos privados em que contribuo</sub></p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/p6.svg" alt="csi (repositório privado)" width="100%" /></td>
+    <td width="50%"><img src="assets/p7.svg" alt="voala (repositório privado)" width="100%" /></td>
+  </tr>
+</table>
+
+<br/>
+
 <img src="assets/h_stats.svg" alt="Números" width="100%" />
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mafiosobugado&show_icons=true&hide_border=true&bg_color=0b0f19&title_color=00ffa3&icon_color=00b8ff&text_color=c9d1d9&ring_color=a855f7&count_private=true" alt="Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mafiosobugado&layout=compact&hide_border=true&bg_color=0b0f19&title_color=00ffa3&text_color=c9d1d9" alt="Linguagens mais usadas" />
+<img height="170" src="assets/stats.svg" alt="Números no GitHub (inclui repositórios privados)" />
+<img height="170" src="assets/langs.svg" alt="Linguagens mais usadas (inclui repositórios privados)" />
 
 <img src="https://streak-stats.demolab.com?user=mafiosobugado&hide_border=true&background=0b0f19&ring=00b8ff&fire=00ffa3&currStreakLabel=00ffa3&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=7d8590" alt="Streak" />
 
